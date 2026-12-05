@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shivasakhi 👋
 
-<!--
-**shivasakhi18/shivasakhi18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Student in Electronics and Communication Engineering
 
-Here are some ideas to get you started:
+💻 Currently focusing on python programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Exploring software development and building projects
+
+🛠️ **Skills I'm learning**
+- Python
+- HTML
+- CSS
+- C(Basics)
+- C++(Basics)
+- Git & GitHub
+
+
+🎯 **My Goal**
+To become a skilled software developer through consistent learning and practical projects.
+
+
